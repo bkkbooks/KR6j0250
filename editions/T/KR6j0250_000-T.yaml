@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0250/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說一切佛攝相應大教王經聖觀自在菩薩念誦儀軌
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1051.xml
+    old_id: T20n1051
+hash: sha256:3e810bf0ffb8d5f7a30e0ba8a2c24fb1cdc1cc5c4d3b4e030da023717a65658d

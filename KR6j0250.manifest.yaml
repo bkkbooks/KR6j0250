@@ -1,0 +1,50 @@
+canonical_identifier: bkk:krp/KR6j0250/v1
+canonical_location: https://kanripo.org/bkk/KR6j0250/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛說一切佛攝相應大教王經聖觀自在菩薩念誦儀軌
+  identifiers:
+    alt_id:
+    - T20n1051
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1051.xml
+    old_id: T20n1051
+  edition:
+    short: bkk
+editions:
+- short: 明
+  label: 明
+  source_xml_id: wit3
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0250_000.yaml, hash: 'sha256:3e810bf0ffb8d5f7a30e0ba8a2c24fb1cdc1cc5c4d3b4e030da023717a65658d'}
+  - {seq: 1, filename: KR6j0250_001.yaml, hash: 'sha256:52a0f87bd577dd21084aaa8ccbc3a52c9bc073170b011ac6d4648b77737d4ed5'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0250_001.markers.yaml, hash: 'sha256:d4d08518f9fb6e4bc9f6b91477922cba61fa5e9435b0cd73f891c9c60c50e7a1'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0250_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 3846
+  label: '佛說一切佛攝相應大教王經聖
+
+    觀自在菩薩念誦儀軌一卷'
+  type: juan
+  level: 1
+hash: sha256:b4d7707d577a9535677fe19a7b6fe49e26ace6dfde8b84822dd83458b014b881
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
