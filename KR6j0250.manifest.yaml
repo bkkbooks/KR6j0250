@@ -28,9 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0250_000.yaml, hash: 'sha256:3e810bf0ffb8d5f7a30e0ba8a2c24fb1cdc1cc5c4d3b4e030da023717a65658d'}
-  - {seq: 1, filename: KR6j0250_001.yaml, hash: 'sha256:52a0f87bd577dd21084aaa8ccbc3a52c9bc073170b011ac6d4648b77737d4ed5'}
+  - {seq: 1, filename: KR6j0250_001.yaml, hash: 'sha256:20094f5c6c2ad17c6c43814bf868ed3f7800154f74cd9a4f9f9c18b601ffa780'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0250_001.markers.yaml, hash: 'sha256:d4d08518f9fb6e4bc9f6b91477922cba61fa5e9435b0cd73f891c9c60c50e7a1'}
+  - {seq: 0, role: markers, filename: assets/KR6j0250_000.markers.yaml, hash: 'sha256:2988c00d461c7fcbd30def846ce0132a92c3d12a6b2df17c1ab1b93ec7281025'}
+  - {seq: 1, role: markers, filename: assets/KR6j0250_001.markers.yaml, hash: 'sha256:9bc62a12c0b72b7a6fdb89d9f3359e8b14073c432e16acfeb25d7534bac86b7c'}
 table_of_contents:
 - ref:
     seq: 1
@@ -44,7 +45,4 @@ table_of_contents:
     觀自在菩薩念誦儀軌一卷'
   type: juan
   level: 1
-hash: sha256:b4d7707d577a9535677fe19a7b6fe49e26ace6dfde8b84822dd83458b014b881
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:14beb91fb97a592aab38cb8b2b6f45fb82941ec50f5f6ceb035f9bb3fc79ec09
