@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0250/v1
 canonical_location: https://kanripo.org/bkk/KR6j0250/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說一切佛攝相應大教王經聖觀自在菩薩念誦儀軌
   identifiers:
@@ -28,10 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0250_000.yaml, hash: 'sha256:3e810bf0ffb8d5f7a30e0ba8a2c24fb1cdc1cc5c4d3b4e030da023717a65658d'}
-  - {seq: 1, filename: KR6j0250_001.yaml, hash: 'sha256:20094f5c6c2ad17c6c43814bf868ed3f7800154f74cd9a4f9f9c18b601ffa780'}
+  - {seq: 1, filename: KR6j0250_001.yaml, hash: 'sha256:146f17988f1d02009da4b049ecd62b28819a6ec64e22fd01eb06076e5598d2a7'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0250_000.markers.yaml, hash: 'sha256:2988c00d461c7fcbd30def846ce0132a92c3d12a6b2df17c1ab1b93ec7281025'}
-  - {seq: 1, role: markers, filename: assets/KR6j0250_001.markers.yaml, hash: 'sha256:9bc62a12c0b72b7a6fdb89d9f3359e8b14073c432e16acfeb25d7534bac86b7c'}
+  - {seq: 1, role: markers, filename: assets/KR6j0250_001.markers.yaml, hash: 'sha256:f5da13ea6c9c3c0a33983bc09b19a7d34df9d0d35a8a1e9ba2cb34de61756928'}
 table_of_contents:
 - ref:
     seq: 1
@@ -45,4 +45,7 @@ table_of_contents:
     觀自在菩薩念誦儀軌一卷'
   type: juan
   level: 1
-hash: sha256:14beb91fb97a592aab38cb8b2b6f45fb82941ec50f5f6ceb035f9bb3fc79ec09
+hash: sha256:6d3f5a104dd6ed654a91bc49d43b26d1966ee2d2021ebd4e22dda2aaccae9c14
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
